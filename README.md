@@ -1,4 +1,18 @@
-## Hi there 👋
+## Hi there I'm Suela👋
+
+🎓 First-year Computer Science student  
+💻 Interested in Web Development, C programming, and QA Testing  
+📍 Based in Albania  
+
+## 🚀 Skills
+- C programming
+- Java programming
+- C++ programming
+- HTML, CSS, JavaScript
+- Basic software testing
+
+## 📫 Contact
+- Email: ssuelakajo@gmail.com
 
 <!--
 **Ssuela18/Ssuela18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
