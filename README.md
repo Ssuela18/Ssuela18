@@ -1,6 +1,6 @@
 ## Hi there I'm Suela👋
 
-🎓 First-year Computer Science student  
+🎓 Second-year Computer Science student  
 💻 Interested in Web Development, C programming, and QA Testing  
 📍 Based in Albania  
 
